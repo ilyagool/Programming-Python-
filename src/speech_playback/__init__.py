@@ -1,0 +1,1 @@
+"""Desktop audio playback application."""
